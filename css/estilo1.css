@@ -1,0 +1,65 @@
+*{margin: 10px;}
+.padre-grid{
+    background-color: rgb(18, 18, 61);
+    padding: 1px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;/*define cant. de columnas*/
+    grid-template-rows: 1fr 1fr 1fr;/*define cant. de filas*/
+}
+.padre-grid .a{
+    background-color: rgb(253, 8, 192);
+    grid-column:1/4 ;/*delimita  la cant. de columnas*/
+    grid-row:1/2 ;/* delimita la cant. de lineas*/
+    text-align: center;
+    
+}
+.padre-grid .b{
+    background-color: rgb(5, 145, 238);
+    grid-column: 1/1;
+    grid-row: 2/3;
+}
+.padre-grid .c{
+    background-color: rgb(220, 4, 248);
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.padre-grid .d{
+    background-color: rgb(87, 183, 247);
+    grid-column: 3/3;
+    grid-row: 2/3;
+}
+.padre-grid .e{
+    background-color: rgb(5, 66, 107);
+    grid-column: 1/4;
+    grid-row: 3/3;
+    text-align: center;
+}
+
+.padre{
+    background-color: aqua;
+    padding: 5px;
+    display: flex; 
+    
+    flex-direction: row;
+    height: auto;
+    
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    align-items: center; 
+}
+.padre .caja{ /*todo cambio al padre afecta al hijo */
+    background-color: darkblue;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    color: aqua;
+    width: 30%;
+    height: 30%;
+
+}
+img{
+    width: 300px;
+    height: 400px;
+}
